@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>saurabh</title>
+<meta name="description" content="saurabh — building apps & preparing for government exams.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<style>
+  :root {
+    --bg: #ffffff;
+    --ink: #111111;
+    --grey: #777777;
+    --line: #eeeeee;
+  }
+  html.dark {
+    --bg: #0d0d0d;
+    --ink: #e8e8e8;
+    --grey: #999999;
+    --line: #262626;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    transition: background .25s ease, color .25s ease;
+  }
+  .wrap {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 120px 24px 60px;
+  }
+  .head-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  h1 {
+    font-size: 29px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+  .moon {
+    flex: 0 0 auto;
+    background: none;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    color: var(--grey);
+    line-height: 0;
+  }
+  .moon svg { display: block; }
+  .tagline {
+    margin-top: 14px;
+    font-size: 18px;
+    color: var(--grey);
+  }
+  section { margin-top: 80px; }
+  .label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--grey);
+    margin-bottom: 16px;
+  }
+  .label svg { display: block; }
+  p {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  p + p { margin-top: 8px; }
+  a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+  .u { text-decoration: underline; }
+  .items {
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  .items .dot { color: var(--grey); }
+  .arrow { font-size: 15px; }
+  footer {
+    margin-top: 90px;
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+    font-size: 14px;
+    color: var(--grey);
+  }
+  @media (max-width: 480px) {
+    .wrap { padding-top: 90px; }
+    h1 { font-size: 26px; }
+    section { margin-top: 64px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="head-row">
+      <h1>&#128075;&#127997; hey, i'm saurabh!</h1>
+      <button class="moon" id="themeToggle" aria-label="toggle dark mode" title="toggle dark mode">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      </button>
+    </div>
+    <p class="tagline">building apps &amp; preparing for government exams</p>
+
+    <section>
+      <div class="label">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        about
+      </div>
+      <p>accountant by profession</p>
+      <p>creator of <a class="u" href="https://arthoo.vercel.app/">artho</a> &amp; <a class="u" href="https://sauravhhh.github.io/Assampedia/">assampedia</a></p>
+    </section>
+
+    <section>
+      <div class="label">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+        projects
+      </div>
+      <p class="items"><a href="https://arthoo.vercel.app/">artho <span class="arrow">&#8599;</span></a> <span class="dot">&middot;</span> <a href="https://sauravhhh.github.io/Assampedia/">assampedia <span class="arrow">&#8599;</span></a> <span class="dot">&middot;</span> <a href="https://sauravhhh.github.io/PayCalc/">payslip <span class="arrow">&#8599;</span></a> <span class="dot">&middot;</span> <a href="https://sauravhhh.github.io/CID/">cid <span class="arrow">&#8599;</span></a></p>
+    </section>
+
+    <section>
+      <div class="label">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+        links
+      </div>
+      <p class="items"><a href="mailto:saurabh@myagent.mx">email <span class="arrow">&#8599;</span></a> <span class="dot">&middot;</span> <a href="https://github.com/sauravhhh">github <span class="arrow">&#8599;</span></a> <span class="dot">&middot;</span> <a href="https://t.me/hesaurabh">telegram <span class="arrow">&#8599;</span></a></p>
+    </section>
+
+    <footer>2026 &copy; saurabh</footer>
+  </div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    try {
+      if (localStorage.getItem('qzz-theme') === 'dark') root.classList.add('dark');
+    } catch (e) {}
+    document.getElementById('themeToggle').addEventListener('click', function () {
+      var dark = root.classList.toggle('dark');
+      try { localStorage.setItem('qzz-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>
